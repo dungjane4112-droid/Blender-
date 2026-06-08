@@ -1,0 +1,6 @@
+{
+  "name": "Web Blender 3D",
+  "description": "Trình mô phỏng Blender 3D trực quan bằng React, Tailwind CSS và Three.js với đầy đủ Viewport 3D, Outliner, Properties, và Timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
